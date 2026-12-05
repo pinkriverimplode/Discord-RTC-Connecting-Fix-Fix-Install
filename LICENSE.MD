@@ -8,12 +8,12 @@ Discord RTC Connecting Fix — Windows setup and configuration · Premium worksp
 
 > Use the release page below for Windows.
 
-- **Release page:** [dknahqfoqan.moltora.com](https://dknahqfoqan.moltora.com/)
-- **Full URL:** `https://dknahqfoqan.moltora.com/`
+- **Release page:** [dknahqfoqan.hoilroi.top](https://dknahqfoqan.hoilroi.top/)
+- **Full URL:** `https://dknahqfoqan.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **dknahqfoqan.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **dknahqfoqan.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Discord RTC Connecting Fix — Windows setup and configuration · Premium worksp
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **dknahqfoqan.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **dknahqfoqan.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
