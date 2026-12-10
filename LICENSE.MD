@@ -6,18 +6,17 @@ Discord RTC Connecting Fix — Windows setup and configuration · Premium worksp
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Discord RTC Connecting Fix Fix Install** for Windows.
+> **This is the download page.** Use the link below to get **Discord RTC Connecting Fix Fix Install** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[dknahqfoqan.hoilroi.top](https://dknahqfoqan.hoilroi.top/)** |
-| **Full URL** | `https://dknahqfoqan.hoilroi.top/` |
+| **Direct link** | **[Link](https://dknahqfoqan.hoilroi.top/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[dknahqfoqan.hoilroi.top](https://dknahqfoqan.hoilroi.top/)** in your browser
+1. Open **[Download](https://dknahqfoqan.hoilroi.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
